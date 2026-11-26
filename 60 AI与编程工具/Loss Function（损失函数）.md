@@ -3,7 +3,7 @@ type: 技术卡片
 status: 草稿
 aliases: [Loss Function, Loss, 损失函数, Cost Function, 代价函数, Objective Function, 目标函数, 损失]
 created: 2026-10-08
-updated: 2026-10-08
+updated: 2026-11-17
 ---
 
 # Loss Function（损失函数）
@@ -55,3 +55,7 @@ Loss Function 定义错了，优化越强，结果越荒谬。几个真实的例
 - [[Reinforcement Learning（强化学习）]]：reward 是 RL 里的"反向 loss"，同样面临定义错目标的风险。
 - [[Generalization（泛化）]]：正则化项写进 loss，是防止过拟合的手段之一。
 - [[Life as Gradient Descent（把人生当作梯度下降）]]：把"优化错了目标函数"迁移到人生选择上的思维模型。
+
+## 进一步理解
+
+- [[Class Weights（类别权重）]]：往 loss 里给每一类乘一个倍数，让样本少的类别不被样本多的类别淹没。

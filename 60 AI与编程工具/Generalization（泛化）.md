@@ -3,7 +3,7 @@ type: 技术卡片
 status: 草稿
 aliases: [Generalization, 泛化, 泛化性, 泛化能力, Overfitting, 过拟合, Underfitting, 欠拟合, Early Stopping, 提前停止]
 created: 2026-10-08
-updated: 2026-10-08
+updated: 2026-11-17
 ---
 
 # Generalization（泛化）
@@ -65,3 +65,8 @@ Generalization 是模型在**没见过的数据**上也能做对的能力。训�
 - [[Loss Function（损失函数）]]：正则化项直接写进 loss 里。
 - [[Supervised Learning（监督学习）]]："只能学到标签覆盖到的东西"本质上就是泛化边界问题。
 - [[Life as Gradient Descent（把人生当作梯度下降）]]：一次成功或失败只是一个 batch，真正可靠的是跨场景成立的底层能力。
+
+## 进一步理解
+
+- [[Class Imbalance（类别不平衡）]]：模型只猜样本多的那一类，容易被误认成过拟合；它要看每一类单独的分数，不看训练和验证的差距。
+- [[Resampling（重采样）]]：过采样让模型反复看同一条样本，是过拟合的一个常见来源。

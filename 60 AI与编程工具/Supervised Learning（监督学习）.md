@@ -3,7 +3,7 @@ type: 技术卡片
 status: 草稿
 aliases: [Supervised Learning, 监督学习, 有监督学习]
 created: 2026-09-23
-updated: 2026-10-08
+updated: 2026-11-17
 ---
 
 # Supervised Learning（监督学习）
@@ -55,3 +55,4 @@ Supervised Learning 用**带标签**（标准答案）的数据训练模型，�
 - [[Loss Function（损失函数）]]：差距怎么量化、以及定义错目标的后果。
 - [[Gradient Descent（梯度下降）]]："不断调整参数"的具体算法：沿负梯度走、学习率、mini-batch。
 - [[Generalization（泛化）]]："只能学到标签覆盖到的东西"本质上是泛化边界问题。
+- [[Class Imbalance（类别不平衡）]]：标签各类数量差得远时，模型会偏向多的那一类；治法是 [[Resampling（重采样）]] 或 [[Class Weights（类别权重）]]。
